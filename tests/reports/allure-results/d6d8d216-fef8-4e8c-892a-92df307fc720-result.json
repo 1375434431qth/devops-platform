@@ -1,0 +1,1 @@
+{"name": "TC-UI-001: login page loads and login", "status": "skipped", "start": 1782638694848, "stop": 1782638694848, "uuid": "e2e534da-2afa-42d9-9d09-93da86380006", "testCaseId": "2833f2addc2660db55bcf5c490ee6ecd", "fullName": "tests.ui.test_ui_login.TestUILogin#test_login_page_loads", "titlePath": ["tests", "ui", "test_ui_login.py", "TestUILogin"]}
